@@ -226,7 +226,7 @@ private fun RaceControls(
             Text(stringResource(R.string.reset))
         }
     }
-}
+}git init -b main
 
 @Preview(showBackground = true)
 @Composable
